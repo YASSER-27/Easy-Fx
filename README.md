@@ -35,7 +35,7 @@
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/YASSER-27/your-repo-name.git
+    git clone https://github.com/YASSER-27/Easy-Fx.git
     cd YASSER-27
 
 
